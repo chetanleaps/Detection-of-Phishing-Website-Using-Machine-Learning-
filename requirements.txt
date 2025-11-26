@@ -1,0 +1,9 @@
+gunicorn
+scikit-learn
+flask
+flask-cors
+joblib
+numpy
+pandas
+matplotlib
+seaborn
